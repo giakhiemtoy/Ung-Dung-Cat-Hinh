@@ -1,0 +1,5 @@
+{
+  "name": "Ứng Dụng Cắt Hình",
+  "description": "An intelligent tool to convert PDF pages to slides, extract transparent elements using AI, parse text layouts, and export extracted text to Word documents.",
+  "requestFramePermissions": []
+}
